@@ -1,12 +1,9 @@
 body {
     font-family: Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-
     display: flex;
     flex-direction: column;
     margin: 0;
 }
-
-* {outline: 1px solid rgb(255, 0, 0);}
 
 .header {
     background-color: #1f2937;
@@ -53,7 +50,7 @@ ul {
 
 .main-st {
     font-size: 18px;
-    color: #E5E7EB;
+    color: #F9FAF8;
     margin-bottom: 10px;
 }
 
@@ -66,8 +63,6 @@ button {
     align-self: center;
     padding: 4px 20px;
     margin-bottom: 10px;
-    
-
 }
 
 .img-ph {
@@ -89,10 +84,6 @@ button {
 
 .s2 {
     background-color: #ffffff;
-    /* display: flex; */
-    /* flex-direction: column; */
-    /* justify-content: center; */
-    /* align-items: center; */
     gap: 50px;
     padding: 0px 142px 65px 142px;
 }
@@ -130,7 +121,7 @@ button {
     font-size: 36px;
     font-weight: 300;
     font-style: italic;
-    padding: 0px 340px 65px 370px;
+    padding: 0px 360px 65px 380px;
 }
 
 .quoter {
@@ -138,4 +129,34 @@ button {
 }
 .s4 {
     background-color: #ffffff;
+    margin: 80px 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
+
+.action {
+    background-color: #3882F6;
+    padding: 35px 10px 35px 15px;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: space-around;
+    font-size: 22px;
+    border-radius: 22px;
+}  
+button {
+    border: 1px solid white;
+    border-radius: 4px;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.footer {
+    height: 65px;
+    background-color: #1F2937;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
