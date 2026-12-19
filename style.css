@@ -6,7 +6,7 @@ body {
     margin: 0;
 }
 
-/* * {outline: 1px solid rgb(255, 0, 0);} */
+* {outline: 1px solid rgb(255, 0, 0);}
 
 .header {
     background-color: #1f2937;
@@ -16,6 +16,7 @@ body {
     display: flex;
     justify-content: space-around;
     align-items: baseline;
+    gap: 410px;
 }
 
 ul {
@@ -31,35 +32,46 @@ ul {
     background-color: #1f2937;
     color: #f9faf8;
     display: flex;
-    justify-content: space-evenly;
-    padding: 150px;
-
+    justify-content: center;
+    padding: 50px;
     align-content: center;
+    gap: 270px;
 
 }
 
 .hero {
-    margin: 20px;
+    flex-basis: 500px;
 }
 
 .main-t {
     font-size: 48px;
     font-weight: 900;
     color: #f9faf8;
+    margin-bottom: 10px;
 
 }
 
 .main-st {
     font-size: 18px;
     color: #E5E7EB;
+    margin-bottom: 10px;
 }
 
 button {
     background-color: #3882F6;
+    border-radius: 4px;
+    color: white;
+    border: #3882F6;
+    display: flex;
+    align-self: center;
+    padding: 4px 20px;
+    margin-bottom: 10px;
+    
+
 }
 
 .img-ph {
-    padding: 25px;
+    padding: 0px 130px;
     display: flex;
     justify-content: center;
     align-items: center;
